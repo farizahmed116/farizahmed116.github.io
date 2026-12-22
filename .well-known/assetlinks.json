@@ -3,6 +3,6 @@
   "target": {
     "namespace": "android_app",
     "package_name": "io.github.farizahmed116.tqc",
-    "sha256_cert_fingerprints": ["7B:5B:55:46:D7:7F:B9:6F:59:3A:40:35:20:81:04:AC:5E:9C:B0:BB:11:99:6F:DC:E6:E9:C1:9B:C2:5C:02:84"]
+    "sha256_cert_fingerprints": ["7E:3B:2C:27:EA:38:2A:A7:3C:20:A5:4C:22:31:11:00:DE:1A:44:C1:84:AB:D2:75:AB:E3:27:C4:55:76:33:7C"]
   }
 }]
