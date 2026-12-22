@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.farizahmed116.tqc",
+    "sha256_cert_fingerprints": ["7B:5B:55:46:D7:7F:B9:6F:59:3A:40:35:20:81:04:AC:5E:9C:B0:BB:11:99:6F:DC:E6:E9:C1:9B:C2:5C:02:84"]
+  }
+}]
