@@ -1,8 +1,26 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "io.github.farizahmed116.tqc",
-    "sha256_cert_fingerprints": ["7E:3B:2C:27:EA:38:2A:A7:3C:20:A5:4C:22:31:11:00:DE:1A:44:C1:84:AB:D2:75:AB:E3:27:C4:55:76:33:7C"]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.farizahmed116.tqc",
+      "sha256_cert_fingerprints": [
+        "7E:3B:2C:27:EA:38:2A:A7:3C:20:A5:4C:22:31:11:00:DE:1A:44:C1:84:AB:D2:75:AB:E3:27:C4:55:76:33:7C"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.farizahmed116.furqan",
+      "sha256_cert_fingerprints": [
+        "7E:3B:2C:27:EA:38:2A:A7:3C:20:A5:4C:22:31:11:00:DE:1A:44:C1:84:AB:D2:75:AB:E3:27:C4:55:76:33:7C"
+      ]
+    }
   }
-}]
+]
